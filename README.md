@@ -23,7 +23,7 @@ I enjoy solving problems, exploring new technologies, and developing creative so
 
 - **Degree:** BS Information Technology
 - **University:** New Era University
-- **Year:** 2021 – Present
+- **Year:** 2025 – Present
 
 ---
 
