@@ -23,7 +23,7 @@ I enjoy solving problems, exploring new technologies, and developing creative so
 
 - **Degree:** BS Information Technology
 - **University:** New Era University
-- **Year:** 2025 – Present
+- **Year:** 2021 – Present
 
 ---
 
@@ -98,6 +98,11 @@ I enjoy solving problems, exploring new technologies, and developing creative so
   </a>
 </p>
 
+<p align="center">
+  📧 <strong>Email:</strong>
+  <a href="mailto:senomj6@gmail.com">senomj6@gmail.com</a>
+</p>
+
 ---
 
 <h3 align="center">⚡ Keep Learning. Keep Coding. Keep Building. ⚡</h3>
@@ -105,6 +110,8 @@ I enjoy solving problems, exploring new technologies, and developing creative so
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=jamesseno&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
 </p>
+
+<h3 align="center">Thanks for visiting my profile! 🚀</h3>
 
 <!-- ANIMATED FOOTER -->
 <p align="center">
