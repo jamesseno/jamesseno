@@ -21,7 +21,7 @@ I am **Michael James Seño**, with a flair for coding and database management sk
 
 **BS Information Technology**  
 New Era University  
-2021 – Present
+2025 – Present
 
 ---
 
