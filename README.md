@@ -1,5 +1,5 @@
 
-<!-- HEADER -->
+<!-- ANIMATED HEADER -->
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6C63FF,100:00D9FF&height=220&section=header&text=Michael%20James%20Se%C3%B1o&fontSize=35&fontColor=FFFFFF&animation=fadeIn" alt="Profile Banner"/>
 </p>
@@ -23,7 +23,7 @@ I enjoy solving problems, exploring new technologies, and developing creative so
 
 - **Degree:** BS Information Technology
 - **University:** New Era University
-- **Year:** 2025 – Present
+- **Year:** 2021 – Present
 
 ---
 
@@ -84,14 +84,6 @@ I enjoy solving problems, exploring new technologies, and developing creative so
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jamesseno&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph"/>
-</p>
-
----
-
 ## 🌐 Connect With Me
 
 <p align="center">
@@ -108,13 +100,13 @@ I enjoy solving problems, exploring new technologies, and developing creative so
 
 ---
 
-<h3 align="center">Keep Learning. Keep Coding. Keep Building.</h3>
+<h3 align="center">⚡ Keep Learning. Keep Coding. Keep Building. ⚡</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=jamesseno&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
 </p>
 
-<!-- FOOTER -->
+<!-- ANIMATED FOOTER -->
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6C63FF,100:00D9FF&height=120&section=footer" alt="Footer"/>
 </p>
