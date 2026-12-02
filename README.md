@@ -98,11 +98,6 @@ I enjoy solving problems, exploring new technologies, and developing creative so
   </a>
 </p>
 
-<p align="center">
-  📧 <strong>Email:</strong>
-  <a href="mailto:senomj6@gmail.com">senomj6@gmail.com</a>
-</p>
-
 ---
 
 <h3 align="center">⚡ Keep Learning. Keep Coding. Keep Building. ⚡</h3>
