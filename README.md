@@ -1,82 +1,152 @@
 
+<!-- ANIMATED HEADER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6C63FF,100:00D9FF&height=220&section=header&text=Michael%20James%20Seño&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=BS%20Information%20Technology%20Student&descAlignY=55"/>
+
+<!-- ANIMATED TYPING -->
+
 <div align="center">
 
-# Hi there! I'm Michael James Seño 👋
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hello%2C+World!;BS+Information+Technology+Student;Aspiring+Full+Stack+Developer;Web+Development+Enthusiast;Always+Learning+New+Technologies)](https://git.io/typing-svg)
 
-### 💻 BS Information Technology Student | Aspiring IT Professional
-
-*Passionate about coding, databases, and technology.*
+![Profile Views](https://komarev.com/ghpvc/?username=jamesseno&color=00d9ff&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## ⚡ About Me
 
-I am **Michael James Seño**, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in technology began when I enrolled in the BS Information Technology program.
+```javascript
+const michael = {
+    name: "Michael James Seño",
+    education: "BS Information Technology",
+    university: "New Era University",
+    interests: [
+        "Web Development",
+        "Programming",
+        "Database Management",
+        "Software Development"
+    ],
+    currentlyLearning: [
+        "React",
+        "Node.js",
+        "Supabase"
+    ],
+    goal: "Become a Full Stack Developer",
+    motto: "Keep learning, keep building."
+};
+```
+
+I am **Michael James Seño**, an Information Technology student passionate about coding, web development, and database management. I enjoy solving complex problems, exploring new technologies, and building creative solutions.
 
 ---
 
 ## 🎓 Education
 
-**BS Information Technology**  
-New Era University  
-2025 – Present
+- **Degree:** BS Information Technology
+- **University:** New Era University
+- **Year:** 2021 – Present
 
 ---
 
 ## 🏆 Certifications
 
-- [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://www.oracle.com/education/certification/)
+- ☁️ [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://www.oracle.com/education/certification/)
 
-- [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://blogs.oracle.com/cloud-infrastructure/new-oci-courses-in-2023)
+- 🗄️ [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://blogs.oracle.com/cloud-infrastructure/new-oci-courses-in-2023)
 
-- [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=5124A6ABB57F13BFD10184A6C625450F44C75F89F19A4EE6425C0E77D37D5643)
+- 🌐 [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=5124A6ABB57F13BFD10184A6C625450F44C75F89F19A4EE6425C0E77D37D5643)
 
-- [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/119c824a166048c39ecb819a12938580)
+- 📊 [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/119c824a166048c39ecb819a12938580)
 
 ---
 
-## 🛠️ Skill Sets
+## 💻 Tech Stack
+
+<div align="center">
 
 ### Programming Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+<img src="https://skillicons.dev/icons?i=java,js,php&theme=dark" />
 
-### Web Development
+### Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" />
 
-### Databases & Backend Services
+### Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,supabase&theme=dark" />
 
 ![IBM DB2 Cloud](https://img.shields.io/badge/IBM_DB2_Cloud-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### Tools and Technologies
+### Development Tools
 
-![Lucidchart](https://img.shields.io/badge/Lucidchart-F96B13?style=for-the-badge&logoColor=white)
-![Jaspersoft Studio](https://img.shields.io/badge/Jaspersoft_Studio-0078D4?style=for-the-badge&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+<img src="https://skillicons.dev/icons?i=eclipse&theme=dark" />
+
+![Lucidchart](https://img.shields.io/badge/Lucidchart-F96B13?style=for-the-badge)
+![Jaspersoft Studio](https://img.shields.io/badge/Jaspersoft_Studio-0078D4?style=for-the-badge)
+
+</div>
 
 ---
 
-## 📫 You May Reach Me At
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jamesseno&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jamesseno&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=jamesseno&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jamesseno&theme=tokyo-night&hide_border=true&area=true"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-james-se%C3%B1o-395955453/)
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:senomj6@gmail.com)
 
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jamesseno)
+
+</div>
+
 ---
 
 <div align="center">
 
-### ⭐ Thank you for visiting my GitHub profile!
+### 💭 Developer Motto
 
-*Keep learning, keep coding, and keep growing!*
+> "Every line of code is a step toward something greater."
+
+### Thanks for visiting my profile!
 
 </div>
+
+<!-- ANIMATED FOOTER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6C63FF,100:00D9FF&height=120&section=footer"/>
